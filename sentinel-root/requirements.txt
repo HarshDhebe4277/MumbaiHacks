@@ -1,0 +1,10 @@
+supabase
+shapely
+faker
+python-telegram-bot
+google-generativeai
+dotenv
+fastapi
+uvicorn
+requests
+duckduckgo-search
